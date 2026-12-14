@@ -1,6 +1,28 @@
+LICENSE & ASSET DISCLAIMER
+
+The MIT License below applies exclusively to the source code and original project
+structure in this repository. All third-party audio, visual, and font assets
+(located in the assets/ and images/sounds/ directories) are excluded from the
+MIT License and remain subject to their respective original licenses and terms:
+
+- Audio (Music & SFX):
+  - Background Music: "In Search of Adventures" by Jam Morgan.
+  - Royalty free music and sound effects from https://fesliyanstudios.com
+    (licensed for free non-commercial use under the Fesliyan Studios Policy).
+- Graphics, Textures & UI Icons:
+  - Sand Floor Texture: "Rippled sand texture ground surface beach" by
+    TextureX / DeviantArt (https://deviantart.com), licensed under CC BY 3.0.
+  - UI Icons (Resolution / Fullscreen & Settings): Icons8 (https://icons8.com).
+  - Fonts: "JF Jungle Rock" (Jester Font Studio) and decorative title font
+    (Freeware / Personal Use).
+  - Remaining sprites, backgrounds, and textures originate from free web and
+    community resources collected during the original 2019/2020 school project.
+
+----------------------------------------------------------------------
+
 MIT License
 
-Copyright (c) 2026 ChaotGamer13
+Copyright (c) 2020–2026 ChaotGamer13
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
