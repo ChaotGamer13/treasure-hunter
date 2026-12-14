@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=resolutionIcon
+comment1.params=Breite\ Hoehe
+comment1.target=resolutionIcon(int,\ int)
+comment2.params=Breite\ Hoehe\ Spieler
+comment2.target=resolutionIcon(int,\ int,\ int)
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=void\ choseScreenSize()
+comment5.params=zahl\ divisor
+comment5.target=int\ makeUsable(int,\ int)
+numComments=6
