@@ -1,0 +1,61 @@
+{
+  "name": "treasure-hunter-desktop",
+  "productName": "Treasure Hunter",
+  "version": "1.0.0",
+  "description": "Standalone offline Desktop-Version von Treasure Hunter (Schatzmeister) auf Basis von Electron und Phaser 3.",
+  "main": "main.js",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "sync": "node scripts/sync.js",
+    "start": "electron .",
+    "prebuild": "npm run sync",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux",
+    "build:mac": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.1"
+  },
+  "build": {
+    "appId": "com.treasurehunter.desktop",
+    "productName": "Treasure Hunter",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "build/icon.png",
+      "app/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Game",
+      "icon": "build/icon.png"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.games",
+      "icon": "build/icon.png"
+    }
+  }
+}

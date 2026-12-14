@@ -5,3 +5,5 @@ desktop.ini
 .idea/
 *.log
 *.tmp
+node_modules/
+dist/
