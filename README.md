@@ -15,7 +15,7 @@
 
 ## 📖 About the Project
 
-**Treasure Hunter** (*Schatzkammer*) is a fast-paced local multiplayer chase game originally developed in **2019/2020** as a 10th-grade computer science project in **Greenfoot (Java)** together with [@freddy0](https://github.com/freddy0), who also published the original version on his profile.
+**Treasure Hunter** (*Schatzkammer*) is a fast-paced local multiplayer chase game originally developed in **2019/2020** as a 10th-grade computer science project in **Greenfoot (Java)** together with [@Freddy0](https://github.com/Freddy-0), who also published the original version on his profile.
 
 Years later, the project was ported to **HTML5 / Phaser 3** (with the assistance of **Antigravity**) to make it playable directly in any modern web browser without requiring a Java runtime or Greenfoot installation.
 
